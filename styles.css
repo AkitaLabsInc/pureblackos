@@ -113,7 +113,7 @@ h3 {
   width: 2.5rem;
   height: 2.5rem;
   place-items: center;
-  background: var(--orange);
+  background: #fff;
   border-radius: .22rem;
 }
 
