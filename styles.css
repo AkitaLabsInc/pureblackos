@@ -186,15 +186,14 @@ h3 {
   text-transform: uppercase;
 }
 
-.signal-dot, .release-dot, .capture-dot {
+.capture-dot {
   display: inline-block;
   flex: none;
   width: .48rem;
   height: .48rem;
   background: var(--orange);
+  border-radius: 50%;
 }
-
-.release-dot, .capture-dot { border-radius: 50%; }
 
 .hero {
   display: grid;
@@ -210,7 +209,7 @@ h3 {
 }
 
 .hero h1 {
-  margin-block: 1.35rem 1.48rem;
+  margin-bottom: 1.48rem;
   font-size: clamp(3.75rem, 8.15vw, 7.38rem);
   line-height: .87;
   letter-spacing: -.069em;
@@ -280,24 +279,12 @@ h3 {
 }
 
 .hero-figure figcaption {
-  display: flex;
-  justify-content: space-between;
-  gap: .8rem;
   padding-top: .8rem;
   color: var(--muted);
   font: 500 .69rem/1.4 var(--mono);
   letter-spacing: .07em;
   text-transform: uppercase;
 }
-
-.hero-figure figcaption a {
-  display: flex;
-  align-items: center;
-  gap: .45rem;
-  text-decoration: none;
-}
-
-.hero-figure figcaption a:hover { color: var(--accent); }
 
 .interface-band {
   background: var(--paper-dark);
@@ -343,8 +330,6 @@ h3 {
   gap: 1.25rem clamp(1.3rem, 5vw, 5rem);
   margin-bottom: 2.35rem;
 }
-
-.section-intro .eyebrow { margin-bottom: 1rem; }
 
 .section-intro > p {
   max-width: 27rem;
@@ -436,7 +421,7 @@ h3 {
   background: var(--night);
 }
 
-.dashboard .eyebrow, .dashboard .section-intro > p { color: var(--night-muted); }
+.dashboard .section-intro > p { color: var(--night-muted); }
 .dashboard :focus-visible { outline-color: var(--orange); }
 
 .gallery {
@@ -514,9 +499,7 @@ h3 {
   background: var(--paper-dark);
 }
 
-.evaluation-panel .eyebrow { margin-bottom: 1rem; }
-
-.evaluation-panel p:not(.eyebrow) {
+.evaluation-panel p {
   max-width: 26rem;
   margin-bottom: 1rem;
   color: var(--muted);
@@ -679,7 +662,7 @@ h3 {
   font-size: clamp(2.65rem, 7vw, 5.7rem);
 }
 
-.article-hero p:not(.eyebrow) {
+.article-hero p {
   max-width: 45rem;
   color: var(--muted);
   font-size: clamp(1.05rem, 2vw, 1.23rem);
@@ -769,7 +752,7 @@ h3 {
 
   .hero h1 {
     font-size: clamp(3.35rem, 13vw, 5.8rem);
-    margin-block: 1rem 1.15rem;
+    margin-bottom: 1.15rem;
   }
 
   .hero-image { aspect-ratio: 1.22; }
@@ -787,8 +770,6 @@ h3 {
 
   .section-intro, .evaluation-panel, .faq, .article-layout { grid-template-columns: 1fr; }
   .section-intro { margin-bottom: 1.5rem; }
-  .section-intro .eyebrow { margin-bottom: .75rem; }
-
   .features { grid-template-columns: 1fr; }
 
   .feature + .feature {
