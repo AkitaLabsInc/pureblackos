@@ -203,7 +203,6 @@ h3 {
 
 .hero-copy {
   min-width: 0;
-  padding-bottom: 1.75rem;
 }
 
 .hero h1 {
@@ -274,14 +273,6 @@ h3 {
     linear-gradient(#f7f4ed88, #f7f4ed88) bottom right / 1.05rem 1px,
     linear-gradient(#f7f4ed88, #f7f4ed88) bottom right / 1px 1.05rem;
   background-repeat: no-repeat;
-}
-
-.hero-figure figcaption {
-  padding-top: .8rem;
-  color: var(--muted);
-  font: 500 .69rem/1.4 var(--mono);
-  letter-spacing: .07em;
-  text-transform: uppercase;
 }
 
 .interface-band {
@@ -720,7 +711,6 @@ h3 {
 
 @media (max-width: 920px) {
   .hero h1 { font-size: clamp(3.4rem, 8.6vw, 7rem); }
-  .hero-copy { padding-bottom: .8rem; }
   .actions { margin-top: 1.2rem; }
 }
 
@@ -746,7 +736,6 @@ h3 {
   .main-nav a { padding-block: .26rem; }
 
   .hero { grid-template-columns: 1fr; gap: 1.75rem; }
-  .hero-copy { padding-bottom: 0; }
 
   .hero h1 {
     font-size: clamp(3.35rem, 13vw, 5.8rem);
@@ -786,7 +775,6 @@ h3 {
 
 @media (max-width: 470px) {
   .header-cta { gap: .45rem; padding-inline: .62rem; }
-  .hero-figure figcaption { font-size: .64rem; }
 
   .gallery { grid-template-columns: 1fr; }
 
