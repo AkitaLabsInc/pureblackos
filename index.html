@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pureblack OS | Resilient Mesh Networking by Akita Labs</title>
+  <meta name="description" content="Pureblack OS is a resilient networking stack for encrypted mesh, LoRa and Wi-Fi HaLow, delay-tolerant delivery, and radio telemetry on intermittent links.">
+  <meta name="keywords" content="Pureblack OS, PureblackOS, Pureblack Network Stack, encrypted mesh networking, LoRa, Wi-Fi HaLow, delay-tolerant networking, radio telemetry, Akita Labs Inc.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f7f4ed">
+  <link rel="canonical" href="https://akitalabsinc.github.io/pureblackos/">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="alternate" href="llms.txt" type="text/plain" title="Pureblack OS project summary">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:site_name" content="Pureblack OS">
+  <meta property="og:url" content="https://akitalabsinc.github.io/pureblackos/">
+  <meta property="og:title" content="Pureblack OS | Resilient mesh networking">
+  <meta property="og:description" content="Encrypted mesh, delay-tolerant networking, and a radio operations dashboard for intermittent links.">
+  <meta property="og:image" content="https://akitalabsinc.github.io/pureblackos/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pureblack OS with an illustrated field radio against an orange sunset">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pureblack OS | Resilient mesh networking">
+  <meta name="twitter:description" content="Encrypted mesh, delay-tolerant networking, and a radio operations dashboard for intermittent links.">
+  <meta name="twitter:image" content="https://akitalabsinc.github.io/pureblackos/assets/social-card.jpg">
+  <meta name="twitter:image:alt" content="Pureblack OS with an illustrated field radio against an orange sunset">
+  <link rel="preload" href="assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://akitalabs.ca/#organization",
+        "name": "Akita Labs Inc.",
+        "url": "https://akitalabs.ca/",
+        "email": "info@akitalabs.ca",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4551 Zimmerman Ave",
+          "addressLocality": "Niagara Falls",
+          "addressRegion": "ON",
+          "addressCountry": "CA"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://akitalabsinc.github.io/pureblackos/#website",
+        "name": "Pureblack OS",
+        "url": "https://akitalabsinc.github.io/pureblackos/",
+        "inLanguage": "en-CA",
+        "publisher": { "@id": "https://akitalabs.ca/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://akitalabsinc.github.io/pureblackos/#software",
+        "name": "Pureblack OS",
+        "alternateName": "PureblackOS",
+        "description": "A modular system built on the Pureblack Network Stack for encrypted mesh routing, delay-tolerant delivery, and radio telemetry.",
+        "applicationCategory": "CommunicationApplication",
+        "operatingSystem": "Linux",
+        "softwareVersion": "2.1.0b1",
+        "url": "https://akitalabsinc.github.io/pureblackos/",
+        "publisher": { "@id": "https://akitalabs.ca/#organization" },
+        "image": "https://akitalabsinc.github.io/pureblackos/assets/pureblack-logo.png",
+        "screenshot": [
+          "https://akitalabsinc.github.io/pureblackos/assets/network-bridge-desktop.webp",
+          "https://akitalabsinc.github.io/pureblackos/assets/network-bridge-mobile.webp"
+        ],
+        "featureList": [
+          "Encrypted multi-hop mesh networking",
+          "LoRa, Wi-Fi HaLow, Ethernet and serial interfaces",
+          "Store-and-forward delivery for intermittent links",
+          "Browser-based network bridge dashboard"
+        ]
+      }
+    ]
+  }
+  </script>
+  <script src="screenshots.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Pureblack OS home">
+        <span class="brand-mark"><img src="assets/pureblack-logo.png" width="34" height="34" alt=""></span>
+        <span>Pureblack<span class="brand-os"> OS</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="architecture/">Architecture</a>
+      </nav>
+      <a class="button outline header-cta" href="#evaluate">Get in touch <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span>Pureblack Network Stack</p>
+        <h1 id="hero-title">Built for <em>unreliable<br>links.</em></h1>
+        <p class="hero-intro">Pureblack OS brings encrypted mesh networking, delay-tolerant delivery, and radio telemetry to places where connectivity comes and goes.</p>
+        <div class="actions">
+          <a class="button primary" href="architecture/">Explore the stack <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#dashboard">See the dashboard <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="hero-image">
+          <img src="assets/field-radio.webp" srcset="assets/field-radio-small.webp 640w, assets/field-radio.webp 1200w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1370px) 46vw, 618px" width="1200" height="1200" alt="Illustration of a black field radio on a rocky ridge at sunset" fetchpriority="high">
+          <span class="image-corner" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <span>Field radio illustration</span>
+          <a href="#evaluate"><span class="release-dot" aria-hidden="true"></span>2.1.0b1 beta</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="interface-band">
+      <div class="wrap interface-inner">
+        <p class="eyebrow">Supported interfaces</p>
+        <ul aria-label="Selected network interfaces">
+          <li>LoRa</li>
+          <li>Wi-Fi HaLow</li>
+          <li>Ethernet</li>
+          <li>Serial</li>
+          <li>TCP/UDP</li>
+        </ul>
+      </div>
+    </div>
+
+    <section id="capabilities" class="wrap section capabilities" aria-labelledby="capabilities-title">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span>Core capabilities</p>
+          <h2 id="capabilities-title">One stack, many links.</h2>
+        </div>
+        <p>Build on the Pureblack Network Stack to route across mixed interfaces, queue data through outages, and see what each radio is reporting.</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <span class="feature-icon mesh-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>Encrypted mesh</h3>
+          <p>Nodes discover multi-hop routes and address peers by cryptographic identity. Encrypted links can span radio, local network, and serial interfaces.</p>
+          <a class="text-link" href="architecture/#mesh">Mesh transport <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="feature">
+          <span class="feature-icon queue-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>Store and forward</h3>
+          <p>Delay-tolerant networking queues data when a peer is unavailable. The gateway can retry delivery while the bundle remains valid.</p>
+          <a class="text-link" href="architecture/#delivery">Delivery and retries <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="feature">
+          <span class="feature-icon radio-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3>Radio observability</h3>
+          <p>Inspect the connected radio, configured channels, observed nodes, and reported signal or battery measurements from a browser.</p>
+          <a class="text-link" href="#dashboard">Dashboard screenshots <span aria-hidden="true">↓</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section dashboard" aria-labelledby="dashboard-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow"><span class="signal-dot" aria-hidden="true"></span>Operations dashboard</p>
+            <h2 id="dashboard-title">See what the radio sees.</h2>
+          </div>
+          <p>The network bridge puts device status, channel state, observations, and delivery in one browser view. Both screenshots show the actual interface with sample data.</p>
+        </div>
+        <div class="gallery">
+          <figure class="capture">
+            <div class="capture-bar"><span class="capture-dot" aria-hidden="true"></span>Network bridge <span class="capture-type">Desktop</span></div>
+            <a class="capture-image" href="assets/network-bridge-desktop.webp" data-preview="Desktop network bridge screenshot">
+              <img src="assets/network-bridge-desktop.webp" width="1440" height="1332" loading="lazy" decoding="async" alt="Pureblack OS desktop network bridge with a connected radio, radio channels, node signal strength, and device telemetry">
+              <span class="enlarge">View full size <span aria-hidden="true">↗</span></span>
+            </a>
+            <figcaption>Connected radio, channel list, observed nodes, and device telemetry.</figcaption>
+          </figure>
+          <figure class="capture">
+            <div class="capture-bar"><span class="capture-dot" aria-hidden="true"></span>Network bridge <span class="capture-type">Mobile</span></div>
+            <a class="capture-image mobile-capture" href="assets/network-bridge-mobile.webp" data-preview="Mobile network bridge screenshot">
+              <img src="assets/network-bridge-mobile.webp" width="390" height="1087" loading="lazy" decoding="async" alt="Mobile network bridge showing cached device details and a disabled firmware status button after the radio disconnects">
+              <span class="enlarge">View full size <span aria-hidden="true">↗</span></span>
+            </a>
+            <figcaption>Cached device details after a radio disconnect.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="evaluate" class="wrap section evaluation" aria-labelledby="evaluate-title">
+      <div class="evaluation-panel">
+        <div>
+          <p class="eyebrow"><span class="release-dot" aria-hidden="true"></span>2.1.0b1 beta</p>
+          <h2 id="evaluate-title">Plan a controlled evaluation.</h2>
+        </div>
+        <div>
+          <p>Pureblack OS is a beta candidate for research and controlled validation. Talk with Akita Labs about your radio hardware, expected link conditions, and what you need to verify before deployment.</p>
+          <a class="button primary" href="mailto:info@akitalabs.ca?subject=Pureblack%20OS%20evaluation">Contact Akita Labs <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap section faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Common questions</h2>
+      <div class="faq-list">
+        <details>
+          <summary>What is Pureblack OS?</summary>
+          <p>Pureblack OS is a modular system built on the Pureblack Network Stack (PNS). It groups networking, radio interfaces, telemetry, and optional integrations into profiles for different node roles.</p>
+        </details>
+        <details>
+          <summary>Does Pureblack OS need internet access?</summary>
+          <p>Local radio and mesh paths can operate without public internet access. Available routes depend on the configured interfaces and reachable peers. Gateway and journal services need connectivity to their configured hosts.</p>
+        </details>
+        <details>
+          <summary>How is Pureblack OS related to PureblackTAC?</summary>
+          <p>Pureblack OS handles mesh networking and radio-side integration. PureblackTAC is a companion for TAK collaboration. The optional network bridge can connect them in a site deployment.</p>
+        </details>
+        <details>
+          <summary>What has been validated?</summary>
+          <p>The 2.1.0b1 beta was validated on Linux in controlled tests, including separate PNS peers, TLS-backed PostgreSQL queues, and the browser dashboard. Production adoption still depends on peer interoperability, recovery and upgrade checks, and independent security validation.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div>
+          <a class="brand" href="./" aria-label="Pureblack OS home">
+            <span class="brand-mark"><img src="assets/pureblack-logo.png" width="34" height="34" alt=""></span>
+            <span>Pureblack<span class="brand-os"> OS</span></span>
+          </a>
+          <p>Resilient mesh networking from Akita Labs Inc.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="architecture/">Stack architecture</a>
+          <a href="#dashboard">Dashboard screenshots</a>
+          <a href="https://akitalabsinc.github.io/pureblacktac/">PureblackTAC <span aria-hidden="true">↗</span></a>
+        </nav>
+        <address>
+          <a href="https://akitalabs.ca/">Akita Labs Inc. <span aria-hidden="true">↗</span></a>
+          <span>4551 Zimmerman Ave<br>Niagara Falls, ON, Canada</span>
+          <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a>
+        </address>
+      </div>
+      <div class="footer-meta">
+        <p>© 2026 Akita Labs Inc.</p>
+        <a href="llms.txt">Plain-text project summary</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="preview-dialog" aria-labelledby="preview-title">
+    <div class="preview-header">
+      <h2 id="preview-title">Screenshot preview</h2>
+      <form method="dialog"><button autofocus>Close <span aria-hidden="true">×</span></button></form>
+    </div>
+    <div class="preview-scroll">
+      <img alt="">
+    </div>
+  </dialog>
+</body>
+</html>

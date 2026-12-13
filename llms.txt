@@ -1,0 +1,20 @@
+# Pureblack OS
+
+> Pureblack OS is a modular system built on the Pureblack Network Stack (PNS) for encrypted mesh routing, delay-tolerant delivery, and radio telemetry on intermittent links. Version 2.1.0b1 is a Linux-tested beta candidate for research and controlled validation.
+
+Pureblack OS supports adapters for LoRa, Wi-Fi HaLow (IEEE 802.11ah), Ethernet, serial, and TCP/UDP. Adapter and interface availability depends on the installed configuration and hardware. Delay-tolerant gateways can hold data and retry while the original bundle remains valid. The network bridge shows radio status, channels, observed nodes, and telemetry. Its public screenshots use sample data.
+
+## Primary pages
+
+- [Pureblack OS](https://akitalabsinc.github.io/pureblackos/): Product overview, capabilities, beta status, and common questions.
+- [Architecture](https://akitalabsinc.github.io/pureblackos/architecture/): Mesh transport, supported interface types, delay-tolerant delivery, radio observations, and beta validation.
+
+## Screenshots
+
+- [Desktop network bridge](https://akitalabsinc.github.io/pureblackos/assets/network-bridge-desktop.webp): Connected radio, channel list, observed nodes, and telemetry.
+- [Mobile network bridge](https://akitalabsinc.github.io/pureblackos/assets/network-bridge-mobile.webp): Cached device details and controls after a radio disconnect.
+
+## Related information
+
+- [PureblackTAC](https://akitalabsinc.github.io/pureblacktac/): Companion product for self-hosted TAK collaboration.
+- [Akita Labs Inc.](https://akitalabs.ca/): Publisher and evaluation contact. Email info@akitalabs.ca. 4551 Zimmerman Ave, Niagara Falls, ON, Canada.
