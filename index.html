@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pureblack OS | Resilient Mesh Networking by Akita Labs</title>
   <meta name="description" content="Pureblack OS is a resilient networking stack for encrypted mesh, LoRa and Wi-Fi HaLow, delay-tolerant delivery, and radio telemetry on intermittent links.">
-  <meta name="keywords" content="Pureblack OS, PureblackOS, Pureblack Network Stack, encrypted mesh networking, LoRa, Wi-Fi HaLow, delay-tolerant networking, radio telemetry, Akita Labs Inc.">
+  <meta name="keywords" content="Pureblack OS, PureblackOS, Pureblack Network Stack, encrypted mesh networking, LoRa, Wi-Fi HaLow, delay-tolerant networking, Debian, RHEL, Rocky Linux, OpenBSD, FreeBSD, NetBSD, Akita Labs Inc.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f7f4ed">
   <link rel="canonical" href="https://akitalabsinc.github.io/pureblackos/">
@@ -61,7 +61,7 @@
         "alternateName": "PureblackOS",
         "description": "A modular system built on the Pureblack Network Stack for encrypted mesh routing, delay-tolerant delivery, and radio telemetry.",
         "applicationCategory": "CommunicationApplication",
-        "operatingSystem": "Linux",
+        "operatingSystem": "Debian 13, Red Hat Enterprise Linux 9 and 10, Rocky Linux 9 and 10, OpenBSD 7.9, FreeBSD 14.5, NetBSD 11.0",
         "softwareVersion": "2.1.0b1",
         "url": "https://akitalabsinc.github.io/pureblackos/",
         "publisher": { "@id": "https://akitalabs.ca/#organization" },
@@ -210,8 +210,12 @@
           <p>Pureblack OS handles mesh networking and radio-side integration. PureblackTAC is a companion for TAK collaboration. The optional network bridge can connect them in a site deployment.</p>
         </details>
         <details>
+          <summary>Which operating systems can run Pureblack OS?</summary>
+          <p>The current core build targets Debian, Red Hat Enterprise Linux (RHEL), Rocky Linux, OpenBSD, FreeBSD, and NetBSD. See <a href="architecture/#platforms">platform compatibility</a> for tested versions and coverage.</p>
+        </details>
+        <details>
           <summary>What has been validated?</summary>
-          <p>The 2.1.0b1 beta was validated on Linux in controlled tests, including separate PNS peers, TLS-backed PostgreSQL queues, and the browser dashboard. Production adoption still depends on peer interoperability, recovery and upgrade checks, and independent security validation.</p>
+          <p>Linux integration tests for the 2.1.0b1 beta covered separate PNS peers, TLS-backed PostgreSQL queues, and the browser dashboard. Production adoption still depends on peer interoperability, recovery and upgrade checks, and independent security validation.</p>
         </details>
       </div>
     </section>

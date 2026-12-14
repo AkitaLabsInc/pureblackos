@@ -82,6 +82,7 @@
           <li><a href="#interfaces">Interfaces</a></li>
           <li><a href="#delivery">Delay-tolerant delivery</a></li>
           <li><a href="#observability">Radio observations</a></li>
+          <li><a href="#platforms">Platform compatibility</a></li>
           <li><a href="#readiness">Beta validation</a></li>
         </ul>
       </nav>
@@ -112,9 +113,18 @@
           <p>Observation timestamps show when data was last seen. After a disconnect, the dashboard can keep cached details visible and indicate which controls require a live radio.</p>
           <a class="text-link" href="../#dashboard">View desktop and mobile screenshots <span aria-hidden="true">↗</span></a>
         </section>
+        <section id="platforms" aria-labelledby="platforms-title">
+          <h2 id="platforms-title">Platform compatibility</h2>
+          <p>The current core build requires Python 3.9 or newer. Installed-package and runtime checks covered the following releases.</p>
+          <ul>
+            <li><strong>Linux.</strong> Debian 13, Red Hat Enterprise Linux 9 and 10, and Rocky Linux 9 and 10. The Linux checks ran in distribution containers, using Red Hat Universal Base Images (UBI) for RHEL.</li>
+            <li><strong>BSD.</strong> OpenBSD 7.9, FreeBSD 14.5, and NetBSD 11.0 on amd64 virtual machines.</li>
+          </ul>
+          <p>The checks cover the installed commands, daemon startup, local status queries, and two-way TCP and Backbone traffic. Confirm radio hardware, database services, and other optional integrations on the intended deployment.</p>
+        </section>
         <section id="readiness" aria-labelledby="readiness-title">
           <h2 id="readiness-title">Beta validation</h2>
-          <p>Version 2.1.0b1 is a Linux-tested beta candidate. Controlled tests covered daemon startup and restart, transfers between separate PNS processes, TLS-backed PostgreSQL queues, and the browser-based network bridge.</p>
+          <p>Version 2.1.0b1 is a beta candidate. Controlled Linux integration tests covered daemon startup and restart, transfers between separate PNS processes, TLS-backed PostgreSQL queues, and the browser-based network bridge.</p>
           <p>Production readiness depends on validation with real peers, recovery and upgrades on the intended deployment, and independent security assessment.</p>
           <a class="text-link" href="../#evaluate">Discuss an evaluation <span aria-hidden="true">↗</span></a>
         </section>
