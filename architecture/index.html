@@ -3,37 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pureblack OS Architecture | Mesh, LoRa &amp; Delay-Tolerant Networking</title>
-  <meta name="description" content="Explore how Pureblack OS routes encrypted mesh traffic over LoRa and Wi-Fi HaLow, queues data through outages, and reports radio telemetry.">
-  <meta name="keywords" content="Pureblack OS architecture, encrypted mesh transport, LoRa gateway, Wi-Fi HaLow, delay-tolerant networking, store and forward, radio telemetry">
+  <title>PureblackOS Architecture | Mesh, LoRa &amp; Delay-Tolerant Networking</title>
+  <meta name="description" content="Explore how PureblackOS routes encrypted mesh traffic over LoRa and Wi-Fi HaLow, queues data through outages, and reports radio telemetry.">
+  <meta name="keywords" content="PureblackOS architecture, encrypted mesh transport, LoRa gateway, Wi-Fi HaLow, delay-tolerant networking, store and forward, radio telemetry">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f7f4ed">
   <link rel="canonical" href="https://akitalabsinc.github.io/pureblackos/architecture/">
   <link rel="icon" href="../assets/favicon.png" type="image/png">
-  <link rel="alternate" href="../llms.txt" type="text/plain" title="Pureblack OS project summary">
+  <link rel="alternate" href="../llms.txt" type="text/plain" title="PureblackOS project summary">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_CA">
-  <meta property="og:site_name" content="Pureblack OS">
+  <meta property="og:site_name" content="PureblackOS">
   <meta property="og:url" content="https://akitalabsinc.github.io/pureblackos/architecture/">
-  <meta property="og:title" content="Pureblack OS Architecture">
-  <meta property="og:description" content="How mesh routing, store-and-forward queues, and radio telemetry work together in Pureblack OS.">
+  <meta property="og:title" content="PureblackOS Architecture">
+  <meta property="og:description" content="How mesh routing, store-and-forward queues, and radio telemetry work together in PureblackOS.">
   <meta property="og:image" content="https://akitalabsinc.github.io/pureblackos/assets/social-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Pureblack OS with an illustrated field radio against an orange sunset">
+  <meta property="og:image:alt" content="PureblackOS with an illustrated field radio against an orange sunset">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pureblack OS Architecture">
-  <meta name="twitter:description" content="How mesh routing, store-and-forward queues, and radio telemetry work together in Pureblack OS.">
+  <meta name="twitter:title" content="PureblackOS Architecture">
+  <meta name="twitter:description" content="How mesh routing, store-and-forward queues, and radio telemetry work together in PureblackOS.">
   <meta name="twitter:image" content="https://akitalabsinc.github.io/pureblackos/assets/social-card.jpg">
-  <meta name="twitter:image:alt" content="Pureblack OS with an illustrated field radio against an orange sunset">
+  <meta name="twitter:image:alt" content="PureblackOS with an illustrated field radio against an orange sunset">
   <link rel="stylesheet" href="../styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
     "@id": "https://akitalabsinc.github.io/pureblackos/architecture/#article",
-    "headline": "How Pureblack OS works",
-    "description": "How mesh routing, store-and-forward queues, and radio telemetry work together in Pureblack OS.",
+    "headline": "How PureblackOS works",
+    "description": "How mesh routing, store-and-forward queues, and radio telemetry work together in PureblackOS.",
     "url": "https://akitalabsinc.github.io/pureblackos/architecture/",
     "image": "https://akitalabsinc.github.io/pureblackos/assets/social-card.jpg",
     "inLanguage": "en-CA",
@@ -52,9 +52,9 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../" aria-label="Pureblack OS home">
+      <a class="brand" href="../" aria-label="PureblackOS home">
         <span class="brand-mark"><img src="../assets/pureblack-logo.png" width="34" height="34" alt=""></span>
-        <span>Pureblack<span class="brand-os"> OS</span></span>
+        <span>Pureblack<span class="brand-os">OS</span></span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="../#capabilities">Capabilities</a>
@@ -68,9 +68,9 @@
   <main id="main" tabindex="-1">
     <div class="article-hero">
       <div class="wrap">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">Pureblack OS</a> / <span aria-current="page">Architecture</span></nav>
-        <h1>How Pureblack OS works</h1>
-        <p>Pureblack OS groups network, radio, and telemetry components around the Pureblack Network Stack (PNS). A node profile selects the modules an application needs for a given role.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">PureblackOS</a> / <span aria-current="page">Architecture</span></nav>
+        <h1>How PureblackOS works</h1>
+        <p>PureblackOS groups network, radio, and telemetry components around the Pureblack Network Stack (PNS). A node profile selects the modules an application needs for a given role.</p>
       </div>
     </div>
 
@@ -90,7 +90,7 @@
         <section id="mesh" aria-labelledby="mesh-title">
           <h2 id="mesh-title">Encrypted mesh transport</h2>
           <p>PNS uses cryptographic identities to address peers and discover routes. Transport nodes can forward packets across multiple hops. The same stack supports encrypted links over local radio and conventional network interfaces.</p>
-          <p>Pureblack OS exposes a registry of optional modules so applications can reuse the transport and select radio, telemetry, or other adapters for their node profiles.</p>
+          <p>PureblackOS exposes a registry of optional modules so applications can reuse the transport and select radio, telemetry, or other adapters for their node profiles.</p>
         </section>
         <section id="interfaces" aria-labelledby="interfaces-title">
           <h2 id="interfaces-title">Radio and network interfaces</h2>
@@ -136,9 +136,9 @@
     <div class="wrap">
       <div class="footer-main">
         <div>
-          <a class="brand" href="../" aria-label="Pureblack OS home">
+          <a class="brand" href="../" aria-label="PureblackOS home">
             <span class="brand-mark"><img src="../assets/pureblack-logo.png" width="34" height="34" alt=""></span>
-            <span>Pureblack<span class="brand-os"> OS</span></span>
+            <span>Pureblack<span class="brand-os">OS</span></span>
           </a>
           <p>Resilient mesh networking from Akita Labs Inc.</p>
         </div>

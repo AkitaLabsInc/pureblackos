@@ -1,14 +1,14 @@
-# Pureblack OS
+# PureblackOS
 
-> Pureblack OS is a modular system built on the Pureblack Network Stack (PNS) for encrypted mesh routing, delay-tolerant delivery, and radio telemetry on intermittent links. Version 2.1.0b1 is a beta candidate for research and controlled validation.
+> PureblackOS is a modular system built on the Pureblack Network Stack (PNS) for encrypted mesh routing, delay-tolerant delivery, and radio telemetry on intermittent links. Version 2.1.0b1 is a beta candidate for research and controlled validation.
 
-Pureblack OS supports adapters for LoRa, Wi-Fi HaLow (IEEE 802.11ah), Ethernet, serial, and TCP/UDP. Adapter and interface availability depends on the installed configuration and hardware. Delay-tolerant gateways can hold data and retry while the original bundle remains valid. The network bridge shows radio status, channels, observed nodes, and telemetry. Its public screenshots use sample data.
+PureblackOS supports adapters for LoRa, Wi-Fi HaLow (IEEE 802.11ah), Ethernet, serial, and TCP/UDP. Adapter and interface availability depends on the installed configuration and hardware. Delay-tolerant gateways can hold data and retry while the original bundle remains valid. The network bridge shows radio status, channels, observed nodes, and telemetry. Its public screenshots use sample data.
 
 The current core build requires Python 3.9 or newer. Core validation covers Debian 13, RHEL 9 and 10 with Red Hat UBI, Rocky Linux 9 and 10, OpenBSD 7.9, FreeBSD 14.5, and NetBSD 11.0. The checks exercise the installed commands, local status queries, and two-way TCP and Backbone traffic.
 
 ## Primary pages
 
-- [Pureblack OS](https://akitalabsinc.github.io/pureblackos/): Product overview, capabilities, beta status, and common questions.
+- [PureblackOS](https://akitalabsinc.github.io/pureblackos/): Product overview, capabilities, beta status, and common questions.
 - [Architecture](https://akitalabsinc.github.io/pureblackos/architecture/): Mesh transport, supported interface types, delay-tolerant delivery, radio observations, platform compatibility, and beta validation.
 
 ## Screenshots
